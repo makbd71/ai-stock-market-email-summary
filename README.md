@@ -1,1 +1,1 @@
-# AI-Stock-Market-Summury-from-email.py
+# AI Stock Market Email Summary
